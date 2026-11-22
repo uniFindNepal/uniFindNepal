@@ -1,0 +1,92 @@
+"Faculty_ID","Degree_Level","Duration"
+"F01","Bachelor","4 Years"
+"F01","Master","2 Years"
+"F02","Bachelor","5.5 Years (BAMS)"
+"F02","Master","3 Years (MD)"
+"F03","Bachelor","4 Years"
+"F03","Master","2 Years"
+"F04","Bachelor","4 Years"
+"F04","Master","2 Years"
+"F05","Bachelor",NULL
+"F05","Non-Degree / Diploma",NULL
+"F06","Bachelor","4 Years (BE)"
+"F06","Master","2 Years (ME/M.Sc.)"
+"F07","Bachelor","4 Years"
+"F07","Master","2 Years"
+"F08","Bachelor","4 Years (B.Sc. Ag)"
+"F08","Master","2 Years (M.Sc.)"
+"F08","PhD",NULL
+"F09","Bachelor","4 Years (B.Sc. Forestry)"
+"F09","Master","2 Years (M.Sc.)"
+"F09","PhD",NULL
+"F10","Bachelor","4 Years (BFA)"
+"F10","Master","2 Years (MFA)"
+"F11","Bachelor","5.5 Years (MBBS)"
+"F11","DM/MCh",NULL
+"F11","Master","3 Years (MD/MS)"
+"F12","Bachelor","4 Years (B.Ed.)"
+"F12","Master","2 Years (M.Ed.)"
+"F12","MPhil",NULL
+"F12","PhD",NULL
+"F13","Bachelor","4 Years"
+"F13","Master","2 Years"
+"F13","MPhil",NULL
+"F14","Bachelor","3 Years (LLB); 5 Years (BA LLB)"
+"F14","Master","2 Years (LLM)"
+"F15","Bachelor","4 Years"
+"F15","Master","2 Years"
+"F15","MPhil",NULL
+"F15","PhD",NULL
+"F16","Bachelor (Shastri)","4 Years (Shastri)"
+"F16","Master (Acharya)","2 Years (Acharya)"
+"F16","PhD",NULL
+"F17","Bachelor","4 Years"
+"F17","Master","2 Years"
+"F17","MPhil",NULL
+"F17","PhD",NULL
+"F18","Bachelor","4–5.5 Years (Bachelor)"
+"F18","DM/MCh",NULL
+"F18","Master","2–3 Years (Master)"
+"F19","Bachelor","4 Years"
+"F19","Master","2 Years"
+"F20","Bachelor","4 Years"
+"F20","Master","2 Years"
+"F21","Bachelor","4 Years"
+"F21","Master","2 Years"
+"F21","MPhil",NULL
+"F21","PhD",NULL
+"F22","Bachelor","4 Years"
+"F22","Master","2 Years"
+"F22","MPhil",NULL
+"F22","PhD",NULL
+"F23","Bachelor","1–4 Years"
+"F23","Master","2 Years"
+"F23","MPhil",NULL
+"F23","PhD",NULL
+"F24","Bachelor","4 Years"
+"F24","Master","2 Years"
+"F25","Master","2 Years"
+"F25","PhD","3–4 Years (PhD)"
+"F26","Bachelor","4 Years"
+"F26","Master","2 Years"
+"F26","MPhil",NULL
+"F26","PhD",NULL
+"F27","Bachelor","4 Years"
+"F27","Master","2 Years"
+"F27","PhD",NULL
+"F28","Bachelor","4–5.5 Years (Bachelor)"
+"F28","Master","2–3 Years (Master)"
+"F29","Bachelor","4–5 Years (Bachelor)"
+"F29","Master","2 Years"
+"F29","MPhil",NULL
+"F30","Bachelor","4 Years"
+"F30","Diploma","3 Years"
+"F30","Master",NULL
+"F31","Bachelor",NULL
+"F31","Master",NULL
+"F32","Bachelor","4–5 Years"
+"F32","Master","2 Years"
+"F33","Bachelor","4–5 Years"
+"F33","Master","2 Years"
+"F34","Bachelor","4 Years (B.Tech)"
+"F34","Master","2 Years (MBA)"

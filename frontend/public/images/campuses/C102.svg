@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Rara Multiple Campus">
+  <rect width="800" height="450" fill="#F4F6F9"/>
+  <g opacity="0.55" stroke="#CBD5E1" stroke-width="1.2" fill="none">
+    <path d="M0 365 Q200 325 400 355 T800 340"/>
+    <path d="M0 395 Q220 360 440 385 T800 375"/>
+    <rect x="34" y="34" width="732" height="382" rx="14"/>
+  </g>
+  <g transform="translate(362, 92)">
+    <rect x="0" y="0" width="76" height="76" rx="18" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.5"/>
+    <path d="M18 33L38 23L58 33L38 43Z" fill="none" stroke="#334155" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M25 37V47C30 52 46 52 51 47V37" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M58 33V45" fill="none" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="210" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4" fill="#334155">MWU · KARNALI PROVINCE</text>
+  <text x="400" y="252" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="27" font-weight="700" fill="#111827">Rara Multiple Campus</text>
+  <text x="400" y="296" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16" font-weight="500" fill="#4B5563">Mid-West University</text>
+  <text x="400" y="326" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" fill="#6B7280">Gamgadhi, Mugu</text>
+</svg>

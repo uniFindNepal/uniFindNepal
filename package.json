@@ -1,0 +1,27 @@
+{
+  "name": "unifind-nepal",
+  "version": "1.0.0",
+  "description": "uniFindNepal — University & Major Information Management System (MySQL + Express.js)",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend"
+  },
+  "keywords": [
+    "university",
+    "mysql",
+    "express",
+    "database-design"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
+  }
+}

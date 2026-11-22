@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+*.log
+
+# Environment variables (contains local DB credentials)
+.env
+.env.local
+
+# Local draft archive (not needed on GitHub)
+archive/
+
+# OS & editor files
+.DS_Store
+Thumbs.db

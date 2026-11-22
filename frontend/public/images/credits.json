@@ -1,0 +1,1237 @@
+{
+  "universities": {
+    "U01": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U02": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "U03": {
+      "path": "/images/universities/U03.jpg",
+      "sourceTitle": "Kathmandu University.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
+      "author": "Algosig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U04": {
+      "path": "/images/universities/U04.jpg",
+      "sourceTitle": "Pokhara University entrance.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pokhara_University_entrance.jpg",
+      "author": "Anup Sadi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U05": {
+      "path": "/images/universities/U05.jpg",
+      "sourceTitle": "Central office LBU.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_office_LBU.jpg",
+      "author": "Robinpanthee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U06": {
+      "path": "/images/universities/U06.jpg",
+      "sourceTitle": "कृषि तथा वन विज्ञान विश्वविद्यालय.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF_%E0%A4%A4%E0%A4%A5%E0%A4%BE_%E0%A4%B5%E0%A4%A8_%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF.jpg",
+      "author": "पर्वत सुबेदी",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U08": {
+      "path": "/images/universities/U08.jpg",
+      "sourceTitle": "NOU Bulding.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NOU_Bulding.jpg",
+      "author": "Nawaraj Ghimire",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U10": {
+      "path": "/images/universities/U10.png",
+      "sourceTitle": "Madan Bhandari University of Science and Technology.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madan_Bhandari_University_of_Science_and_Technology.png",
+      "author": "Kinsu08",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U11": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U15": {
+      "path": "/images/universities/U15.png",
+      "sourceTitle": "New Logo of Purbanchal University.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Logo_of_Purbanchal_University.png",
+      "author": "Purbanchaluniversity",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U18": {
+      "path": "/images/universities/U18.jpg",
+      "sourceTitle": "Madhesh agriculture university rajbiraj.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madhesh_agriculture_university_rajbiraj.jpg",
+      "author": "Gajendra Ray",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U20": {
+      "path": "/images/universities/U20.jpg",
+      "sourceTitle": "Lumbini Technological University.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lumbini_Technological_University.jpg",
+      "author": "Nawaraj Ghimire",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "campuses": {
+    "C001": {
+      "path": "/images/campuses/C001.jpg",
+      "sourceTitle": "Nepali Wikimedia with OSAC in Amrit Campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepali_Wikimedia_with_OSAC_in_Amrit_Campus.jpg",
+      "author": "Prakash Neupane",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "C002": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C003": {
+      "path": "/images/campuses/C003.jpg",
+      "sourceTitle": "Bhairahwa Multiple Campus.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhairahwa_Multiple_Campus.jpeg",
+      "author": "Bhart169",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C004": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C005": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C006": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C007": {
+      "path": "/images/campuses/C007.jpg",
+      "sourceTitle": "वीरेन्द्र बहुमुखी क्याम्पस२.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A4%B5%E0%A5%80%E0%A4%B0%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%8D%E0%A4%B0_%E0%A4%AC%E0%A4%B9%E0%A5%81%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%80_%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%B8%E0%A5%A8.jpg",
+      "author": "हिमाल सुबेदी",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C008": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C009": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C010": {
+      "path": "/images/campuses/C010.jpg",
+      "sourceTitle": "Butwal multiple campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butwal_multiple_campus.jpg",
+      "author": "Ashish Sharma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C011": {
+      "path": "/images/campuses/C011.jpg",
+      "sourceTitle": "Campus view CCT.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campus_view_CCT.jpg",
+      "author": "Wikimedia Commons Contributor",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Campus_view_CCT.jpg"
+    },
+    "C012": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C013": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C014": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C015": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C016": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C017": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C018": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C019": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C020": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C021": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C022": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C023": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C024": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C025": {
+      "path": "/images/campuses/C025.jpg",
+      "sourceTitle": "Lamjung campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamjung_campus.jpg",
+      "author": "U.Rosyara",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "C026": {
+      "path": "/images/campuses/C026.jpg",
+      "sourceTitle": "Tribhuwan University Teaching Hospital Block.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuwan_University_Teaching_Hospital_Block.jpg",
+      "author": "Eukesh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "C027": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C028": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C029": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C030": {
+      "path": "/images/campuses/C030.jpg",
+      "sourceTitle": "Mahendra Morang Adarsh Multiple Campus-2237.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahendra_Morang_Adarsh_Multiple_Campus-2237.jpg",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C031": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C032": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C033": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C034": {
+      "path": "/images/campuses/C034.jpg",
+      "sourceTitle": "Ma.ra.ba campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ma.ra.ba_campus.jpg",
+      "author": "Anilmix.wikimedia.nepal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C035": {
+      "path": "/images/campuses/C035.jpg",
+      "sourceTitle": "Mechi Multiple Campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mechi_Multiple_Campus.jpg",
+      "author": "उमेश घिमिरे",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C036": {
+      "path": "/images/campuses/C036.jpg",
+      "sourceTitle": "Saraswati Temple at NCC.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saraswati_Temple_at_NCC.jpg",
+      "author": "Gaurav Dhwaj Khadka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C037": {
+      "path": "/images/campuses/C037.jpg",
+      "sourceTitle": "Nepal-Law-Campus-2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal-Law-Campus-2.jpg",
+      "author": "Ruptse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C038": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C039": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C040": {
+      "path": "/images/campuses/C040.jpg",
+      "sourceTitle": "Paklihawa Campus Main Gate.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paklihawa_Campus_Main_Gate.jpg",
+      "author": "Madhav KC ;Dang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C041": {
+      "path": "/images/campuses/C041.jpg",
+      "sourceTitle": "PashchimanchalCampusFountain.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PashchimanchalCampusFountain.JPG",
+      "author": "Yuppie138",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C042": {
+      "path": "/images/campuses/C042.jpg",
+      "sourceTitle": "Nepal Bhasa Central Department, Tribhuvan Univeersity.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Bhasa_Central_Department,_Tribhuvan_Univeersity.jpg",
+      "author": "Saurav R Tuladhar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "C043": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C044": {
+      "path": "/images/campuses/C044.jpg",
+      "sourceTitle": "PN Campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PN_Campus.jpg",
+      "author": "श्रेष्ठ भूपेन्द्र",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C045": {
+      "path": "/images/campuses/C045.jpg",
+      "sourceTitle": "Public youth campus Dhobichaur.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_youth_campus_Dhobichaur.jpg",
+      "author": "Prakashphuyal30",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "C046": {
+      "path": "/images/campuses/C046.jpg",
+      "sourceTitle": "IOE,Central Campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IOE,Central_Campus.jpg",
+      "author": "Preetchettri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C047": {
+      "path": "/images/campuses/C047.jpg",
+      "sourceTitle": "Purwanchal Campus, Dharan.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Purwanchal_Campus,_Dharan.jpg",
+      "author": "Mithunkunwar9",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C048": {
+      "path": "/images/campuses/C048.jpg",
+      "sourceTitle": "Main2 iaas main admin.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main2_iaas_main_admin.jpg",
+      "author": "U.Rosyara",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "C049": {
+      "path": "/images/campuses/C049.jpg",
+      "sourceTitle": "Main entrance of the Ramswaroop Ramsagar Multiple (RRM) Campus.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_Ramswaroop_Ramsagar_Multiple_(RRM)_Campus.JPG",
+      "author": "Adutta.np",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C050": {
+      "path": "/images/campuses/C050.jpg",
+      "sourceTitle": "Ratna Rajya Laxmi Campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ratna_Rajya_Laxmi_Campus.jpg",
+      "author": "Pitambar Bhattarai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C051": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C052": {
+      "path": "/images/campuses/C052.jpg",
+      "sourceTitle": "Sanothimi campus.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanothimi_campus.JPG",
+      "author": "Srijan Karki",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "C053": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C054": {
+      "path": "/images/campuses/C054.jpg",
+      "sourceTitle": "Shankar Dev Campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shankar_Dev_Campus.jpg",
+      "author": "Sandeep Raut",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C055": {
+      "path": "/images/campuses/C055.jpg",
+      "sourceTitle": "Siddhanath science campus - panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siddhanath_science_campus_-_panoramio.jpg",
+      "author": "Harish Awasthi",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "C056": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C057": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C058": {
+      "path": "/images/universities/U01.jpg",
+      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Tribhuvan University"
+    },
+    "C059": {
+      "path": "/images/campuses/C059.jpg",
+      "sourceTitle": "Thakur Ram Multiple Campus - IMG 9262 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thakur_Ram_Multiple_Campus_-_IMG_9262_(cropped).jpg",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C060": {
+      "path": "/images/campuses/C060.jpg",
+      "sourceTitle": "Thapathali Campus.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thapathali_Campus.jpg",
+      "author": "Franked2004",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C061": {
+      "path": "/images/campuses/C061.jpg",
+      "sourceTitle": "Institute of Forestry,Dean Office - panoramio.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Institute_of_Forestry,Dean_Office_-_panoramio.jpg",
+      "author": "Mr. Nabin Kr. Yadav",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "C062": {
+      "path": "/images/campuses/C062.jpg",
+      "sourceTitle": "Ghanta Ghar-Trichandra College-Kathmandu-1591.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghanta_Ghar-Trichandra_College-Kathmandu-1591.jpg",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C063": {
+      "path": "/images/campuses/C063.jpg",
+      "sourceTitle": "Tribhuvan Multiple Campus, Tansen Palpa.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_Multiple_Campus,_Tansen_Palpa.jpg",
+      "author": "DrooNa.Bhusal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C064": {
+      "path": "/images/campuses/C064.jpg",
+      "sourceTitle": "Kirtipur, Tribhuvan University, Kathmandu, Nepal.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirtipur,_Tribhuvan_University,_Kathmandu,_Nepal.jpg",
+      "author": "Bikashbhandarii",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C065": {
+      "path": "/images/campuses/C065.jpg",
+      "sourceTitle": "Balmiki Campus 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balmiki_Campus_2.jpg",
+      "author": "Janak Bhatta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C066": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C067": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C068": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C069": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C070": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C071": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C072": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C073": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C074": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C075": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C076": {
+      "path": "/images/universities/U02.jpg",
+      "sourceTitle": "Nepal Sanskrit University Building.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nepal_Sanskrit_University_Building.JPG",
+      "author": "Mero Raja",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "universityFallback": "Nepal Sanskrit University"
+    },
+    "C077": {
+      "path": "/images/universities/U03.jpg",
+      "sourceTitle": "Kathmandu University.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
+      "author": "Algosig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Kathmandu University"
+    },
+    "C078": {
+      "path": "/images/universities/U03.jpg",
+      "sourceTitle": "Kathmandu University.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
+      "author": "Algosig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Kathmandu University"
+    },
+    "C079": {
+      "path": "/images/campuses/C079.jpg",
+      "sourceTitle": "Kathmandu University.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
+      "author": "Algosig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C080": {
+      "path": "/images/universities/U03.jpg",
+      "sourceTitle": "Kathmandu University.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
+      "author": "Algosig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Kathmandu University"
+    },
+    "C081": {
+      "path": "/images/universities/U03.jpg",
+      "sourceTitle": "Kathmandu University.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
+      "author": "Algosig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Kathmandu University"
+    },
+    "C082": {
+      "path": "/images/campuses/C082.jpg",
+      "sourceTitle": "Dhulikhel Hospital administrative building.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dhulikhel_Hospital_administrative_building.jpg",
+      "author": "Bnod Basnet",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C083": {
+      "path": "/images/universities/U03.jpg",
+      "sourceTitle": "Kathmandu University.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
+      "author": "Algosig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Kathmandu University"
+    },
+    "C084": {
+      "path": "/images/campuses/C084.jpg",
+      "sourceTitle": "Pokhara University-EIPE-IMG 8814.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pokhara_University-EIPE-IMG_8814.jpg",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C085": {
+      "path": "/images/campuses/C085.jpg",
+      "sourceTitle": "Pokhara University-EIPE-IMG 8815.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pokhara_University-EIPE-IMG_8815.jpg",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C086": {
+      "path": "/images/campuses/C086.jpg",
+      "sourceTitle": "Pokhara University-EIPE-IMG 8798.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pokhara_University-EIPE-IMG_8798.jpg",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C087": {
+      "path": "/images/campuses/C087.jpg",
+      "sourceTitle": "Pokhara University-EIPE-IMG 8793.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pokhara_University-EIPE-IMG_8793.jpg",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C088": {
+      "path": "/images/universities/U04.jpg",
+      "sourceTitle": "Pokhara University entrance.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pokhara_University_entrance.jpg",
+      "author": "Anup Sadi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Pokhara University"
+    },
+    "C089": {
+      "path": "/images/campuses/C089.jpg",
+      "sourceTitle": "Central office LBU.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_office_LBU.jpg",
+      "author": "Robinpanthee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C090": {
+      "path": "/images/universities/U05.jpg",
+      "sourceTitle": "Central office LBU.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_office_LBU.jpg",
+      "author": "Robinpanthee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Lumbini Buddhist University"
+    },
+    "C091": {
+      "path": "/images/universities/U05.jpg",
+      "sourceTitle": "Central office LBU.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_office_LBU.jpg",
+      "author": "Robinpanthee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Lumbini Buddhist University"
+    },
+    "C092": {
+      "path": "/images/campuses/C092.jpg",
+      "sourceTitle": "कृषि तथा वन विज्ञान विश्वविद्यालय.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF_%E0%A4%A4%E0%A4%A5%E0%A4%BE_%E0%A4%B5%E0%A4%A8_%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF.jpg",
+      "author": "पर्वत सुबेदी",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C093": {
+      "path": "/images/universities/U06.jpg",
+      "sourceTitle": "कृषि तथा वन विज्ञान विश्वविद्यालय.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF_%E0%A4%A4%E0%A4%A5%E0%A4%BE_%E0%A4%B5%E0%A4%A8_%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8_%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF.jpg",
+      "author": "पर्वत सुबेदी",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Agriculture and Forestry University"
+    },
+    "C094": {
+      "path": "/images/campuses/C094.svg",
+      "isBanner": true,
+      "sourceTitle": "Babai Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C095": {
+      "path": "/images/campuses/C095.svg",
+      "isBanner": true,
+      "sourceTitle": "Bageshwari Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C096": {
+      "path": "/images/campuses/C096.svg",
+      "isBanner": true,
+      "sourceTitle": "Bheri Gyanodaya Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C097": {
+      "path": "/images/campuses/C097.svg",
+      "isBanner": true,
+      "sourceTitle": "Bheri Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C098": {
+      "path": "/images/campuses/C098.svg",
+      "isBanner": true,
+      "sourceTitle": "Central/Graduate Schools, Surkhet Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C099": {
+      "path": "/images/campuses/C099.svg",
+      "isBanner": true,
+      "sourceTitle": "Jaljala Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C100": {
+      "path": "/images/campuses/C100.svg",
+      "isBanner": true,
+      "sourceTitle": "Musikot Khalanga Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C101": {
+      "path": "/images/campuses/C101.svg",
+      "isBanner": true,
+      "sourceTitle": "Narayan Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C102": {
+      "path": "/images/campuses/C102.svg",
+      "isBanner": true,
+      "sourceTitle": "Rara Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C103": {
+      "path": "/images/campuses/C103.svg",
+      "isBanner": true,
+      "sourceTitle": "School of Management (MUSOM) Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C104": {
+      "path": "/images/campuses/C104.svg",
+      "isBanner": true,
+      "sourceTitle": "Tila Karnali Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C105": {
+      "path": "/images/campuses/C105.svg",
+      "isBanner": true,
+      "sourceTitle": "Vidhyapur Janata Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C106": {
+      "path": "/images/campuses/C106.jpg",
+      "sourceTitle": "NOU Bulding.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NOU_Bulding.jpg",
+      "author": "Nawaraj Ghimire",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C107": {
+      "path": "/images/campuses/C107.svg",
+      "isBanner": true,
+      "sourceTitle": "Gaushala Engineering Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C108": {
+      "path": "/images/campuses/C108.svg",
+      "isBanner": true,
+      "sourceTitle": "Pandit Mangal Kumar Upadhyay Multiple Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C109": {
+      "path": "/images/campuses/C109.svg",
+      "isBanner": true,
+      "sourceTitle": "University Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C110": {
+      "path": "/images/universities/U10.png",
+      "sourceTitle": "Madan Bhandari University of Science and Technology.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madan_Bhandari_University_of_Science_and_Technology.png",
+      "author": "Kinsu08",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Madan Bhandari University of Science and Technology"
+    },
+    "C111": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C112": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C113": {
+      "path": "/images/campuses/C113.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C114": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C115": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C116": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C117": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C118": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C119": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C120": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C121": {
+      "path": "/images/campuses/C121.jpg",
+      "sourceTitle": "Kailali Campus dhg.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kailali_Campus_dhg.jpg",
+      "author": "Jarinnp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "C122": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C123": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C124": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C125": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C126": {
+      "path": "/images/universities/U11.jpg",
+      "sourceTitle": "Faculty of management Far-western University .jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
+      "author": "Harish.awasthi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Far-Western University"
+    },
+    "C127": {
+      "path": "/images/campuses/C127.svg",
+      "isBanner": true,
+      "sourceTitle": "Central / Main Campus (planned) Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C128": {
+      "path": "/images/campuses/C128.svg",
+      "isBanner": true,
+      "sourceTitle": "Multi-campus model (campus not specified) Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C129": {
+      "path": "/images/campuses/C129.svg",
+      "isBanner": true,
+      "sourceTitle": "Main Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C130": {
+      "path": "/images/universities/U15.png",
+      "sourceTitle": "New Logo of Purbanchal University.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Logo_of_Purbanchal_University.png",
+      "author": "Purbanchaluniversity",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "universityFallback": "Purbanchal University"
+    },
+    "C131": {
+      "path": "/images/campuses/C131.svg",
+      "isBanner": true,
+      "sourceTitle": "Manmohan Technical University Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C132": {
+      "path": "/images/campuses/C132.svg",
+      "isBanner": true,
+      "sourceTitle": "Gandaki University Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C133": {
+      "path": "/images/campuses/C133.jpg",
+      "sourceTitle": "Madhesh agriculture university rajbiraj.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madhesh_agriculture_university_rajbiraj.jpg",
+      "author": "Gajendra Ray",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C134": {
+      "path": "/images/campuses/C134.svg",
+      "isBanner": true,
+      "sourceTitle": "Madhesh University Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    },
+    "C135": {
+      "path": "/images/campuses/C135.jpg",
+      "sourceTitle": "Lumbini Technological University.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lumbini_Technological_University.jpg",
+      "author": "Nawaraj Ghimire",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "C136": {
+      "path": "/images/campuses/C136.svg",
+      "isBanner": true,
+      "sourceTitle": "Bagmati University Campus Institutional Banner",
+      "author": "uniFind Nepal",
+      "license": "Institutional Banner"
+    }
+  }
+}
