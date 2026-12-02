@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { AppProvider } from './hooks/useApp';
 import { Header, Footer, SavedDrawer, ToastContainer } from './components/Layout';

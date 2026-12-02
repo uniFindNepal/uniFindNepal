@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { api } from '../api';
 import { UniversityCard } from '../components/Cards';
 
@@ -93,6 +93,7 @@ export default function UniversitiesPage() {
             aria-label="Sort universities"
           >
             <option value="name">Sort: Alphabetical (A–Z)</option>
+            <option value="rank-asc">Sort: Highest Ranked (Nepal)</option>
             <option value="campuses-desc">Sort: Most Campuses</option>
           </select>
 

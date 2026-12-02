@@ -1,9 +1,3 @@
-/**
- * backend/routes/degreeLevels.js
- *
- * Strictly READ-ONLY (GET/SELECT) endpoints for browsing available degree levels.
- */
-
 const express = require('express');
 const router = express.Router();
 const { pool } = require('../db');

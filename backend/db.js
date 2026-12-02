@@ -1,12 +1,3 @@
-/**
- * backend/db.js
- *
- * Strictly READ-ONLY MySQL connection pool for uniFindNepal.
- * Queries university_major_db to power all student discovery features,
- * while blocking any SQL statement that attempts to modify the database
- * (INSERT, UPDATE, DELETE, DROP, ALTER, CREATE, TRUNCATE, RENAME, GRANT, etc.).
- */
-
 const mysql = require('mysql2/promise');
 const path = require('path');
 require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
@@ -22,9 +13,7 @@ const rawPool = mysql.createPool({
   queueLimit: 0
 });
 
-/**
- * Verifies that a SQL statement is strictly read-only (SELECT or SHOW).
- */
+// Guard against any non-read-only SQL statements before execution
 function assertReadOnlySql(sql) {
   const normalized = String(sql || '')
     .replace(/\/\*[\s\S]*?\*\//g, '')
@@ -41,9 +30,6 @@ function assertReadOnlySql(sql) {
   }
 }
 
-/**
- * Read-only wrapper around the MySQL connection pool.
- */
 const pool = {
   async query(sql, params = []) {
     assertReadOnlySql(sql);
@@ -55,9 +41,6 @@ const pool = {
   }
 };
 
-/**
- * Helper function to test database connectivity using a safe SELECT query.
- */
 async function testConnection() {
   const [rows] = await pool.query('SELECT DATABASE() AS db, VERSION() AS version');
   return rows[0];

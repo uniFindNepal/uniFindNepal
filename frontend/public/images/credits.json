@@ -48,6 +48,14 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
+    "U07": {
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo"
+    },
     "U08": {
       "path": "/images/universities/U08.jpg",
       "sourceTitle": "NOU Bulding.jpg",
@@ -56,13 +64,22 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
+    "U09": {
+      "path": "/images/universities/U09.jpg",
+      "sourceTitle": "Rajarshi Janak University Campus Gate, Janakpurdham",
+      "sourceUrl": "https://www.educatenepal.com/institutions/detail/rajarshi-janak-university",
+      "sourceLabel": "EducateNepal",
+      "author": "Rajarshi Janak University",
+      "license": "Institutional Photo"
+    },
     "U10": {
-      "path": "/images/universities/U10.png",
-      "sourceTitle": "Madan Bhandari University of Science and Technology.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madan_Bhandari_University_of_Science_and_Technology.png",
-      "author": "Kinsu08",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "path": "/images/universities/U10.jpg",
+      "sourceTitle": "Madan Bhandari University, Chitlang.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madan_Bhandari_University,_Chitlang.jpg",
+      "sourceLabel": "Wikimedia Commons",
+      "author": "Janak Bhatta",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
     },
     "U11": {
       "path": "/images/universities/U11.jpg",
@@ -72,13 +89,55 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
+    "U12": {
+      "path": "/images/universities/U12.jpg",
+      "sourceTitle": "Arun River Valley, Sankhuwasabha (Planned Campus Region)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:This_is_Arun_river_valley._View_towards_Hatiya._-_panoramio.jpg",
+      "sourceLabel": "Wikimedia Commons",
+      "author": "Wikimedia Commons Contributor",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "U13": {
+      "path": "/images/universities/U13.png",
+      "isEmblem": false,
+      "sourceTitle": "University of Nepal Official Banner",
+      "sourceUrl": "https://edusanjal.com/university/university-of-nepal/",
+      "sourceLabel": "Edusanjal",
+      "author": "University of Nepal",
+      "license": "Official Banner"
+    },
+    "U14": {
+      "path": "/images/universities/U14.jpg",
+      "sourceTitle": "Martyr Dashrath Chand University of Health Sciences Central Administration, Geta",
+      "sourceUrl": "https://edusanjal.com/university/sahid-dasharath-chand-health-science-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Martyr Dashrath Chand University of Health Sciences",
+      "license": "Institutional Photo"
+    },
     "U15": {
-      "path": "/images/universities/U15.png",
-      "sourceTitle": "New Logo of Purbanchal University.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Logo_of_Purbanchal_University.png",
-      "author": "Purbanchaluniversity",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "path": "/images/universities/U15.jpg",
+      "sourceTitle": "Purbanchal University Central Campus, Gothgaun, Morang",
+      "sourceUrl": "https://edusanjal.com/university/purbanchal-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Purbanchal University",
+      "license": "Institutional Photo"
+    },
+    "U16": {
+      "path": "/images/universities/U16.jpg",
+      "sourceTitle": "Manmohan Technical University Campus, Budhiganga, Morang",
+      "sourceUrl": "https://mtu.edu.np",
+      "sourceLabel": "MTU Official Website",
+      "author": "Manmohan Technical University",
+      "license": "Institutional Photo"
+    },
+    "U17": {
+      "path": "/images/universities/U17.jpg",
+      "sourceTitle": "Gandaki University Campus, Pokhara",
+      "sourceUrl": "https://edusanjal.com/university/gandaki-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Gandaki University",
+      "license": "Institutional Photo"
     },
     "U18": {
       "path": "/images/universities/U18.jpg",
@@ -88,6 +147,14 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
+    "U19": {
+      "path": "/images/universities/U19.jpg",
+      "sourceTitle": "Madhesh University Building, Birgunj, Parsa",
+      "sourceUrl": "https://www.collegenp.com/university/madhesh-university/",
+      "sourceLabel": "CollegeNP",
+      "author": "Madhesh University",
+      "license": "Institutional Photo"
+    },
     "U20": {
       "path": "/images/universities/U20.jpg",
       "sourceTitle": "Lumbini Technological University.jpg",
@@ -95,6 +162,15 @@
       "author": "Nawaraj Ghimire",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "U21": {
+      "path": "/images/universities/U21.png",
+      "isEmblem": true,
+      "sourceTitle": "Bagmati University Official Emblem",
+      "sourceUrl": "https://edusanjal.com/university/bagmati-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Bagmati University",
+      "license": "Official Emblem"
     }
   },
   "campuses": {
@@ -107,13 +183,12 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     "C002": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C002.jpg",
+      "sourceTitle": "Ayurveda Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/ayurveda-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Ayurveda Campus",
+      "license": "Institutional Photo"
     },
     "C003": {
       "path": "/images/campuses/C003.jpg",
@@ -124,31 +199,28 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "C004": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C004.jpg",
+      "sourceTitle": "Bhaktapur Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/bhaktapur-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Bhaktapur Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C005": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C005.jpg",
+      "sourceTitle": "Bhojpur Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/bhojpur-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Bhojpur Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C006": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C006.jpg",
+      "sourceTitle": "Biratnagar Nursing Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/biratnagar-nursing-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Biratnagar Nursing Campus",
+      "license": "Institutional Photo"
     },
     "C007": {
       "path": "/images/campuses/C007.jpg",
@@ -202,13 +274,12 @@
       "universityFallback": "Tribhuvan University"
     },
     "C013": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C013.jpg",
+      "sourceTitle": "Dadeldhura Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/dadeldhura-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Dadeldhura Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C014": {
       "path": "/images/universities/U01.jpg",
@@ -220,31 +291,28 @@
       "universityFallback": "Tribhuvan University"
     },
     "C015": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C015.jpg",
+      "sourceTitle": "Dhankuta Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/dhankuta-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Dhankuta Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C016": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C016.jpg",
+      "sourceTitle": "Dhawalagiri Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/dhawalagiri-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Dhawalagiri Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C017": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C017.jpg",
+      "sourceTitle": "Doti Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/doti-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Doti Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C018": {
       "path": "/images/universities/U01.jpg",
@@ -256,22 +324,20 @@
       "universityFallback": "Tribhuvan University"
     },
     "C019": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C019.jpg",
+      "sourceTitle": "Gorkha Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/gorkha-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Gorkha Campus",
+      "license": "Institutional Photo"
     },
     "C020": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C020.jpg",
+      "sourceTitle": "Hetauda (Forestry) Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/hetauda-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Hetauda (Forestry) Campus",
+      "license": "Institutional Photo"
     },
     "C021": {
       "path": "/images/universities/U01.jpg",
@@ -301,13 +367,12 @@
       "universityFallback": "Tribhuvan University"
     },
     "C024": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C024.jpg",
+      "sourceTitle": "Lalitkala Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/lalitkala-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Lalitkala Campus",
+      "license": "Institutional Photo"
     },
     "C025": {
       "path": "/images/campuses/C025.jpg",
@@ -326,31 +391,28 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     "C027": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C027.jpg",
+      "sourceTitle": "Maharajgunj Nursing Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/maharajgunj-nursing-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Maharajgunj Nursing Campus",
+      "license": "Institutional Photo"
     },
     "C028": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C028.jpg",
+      "sourceTitle": "Mahendra Bindeshwori Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/mahendra-bindeshwori-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mahendra Bindeshwori Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C029": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C029.jpg",
+      "sourceTitle": "Mahendra Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/mahendra-multiple-campus-dharan/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mahendra Campus",
+      "license": "Institutional Photo"
     },
     "C030": {
       "path": "/images/campuses/C030.jpg",
@@ -370,22 +432,20 @@
       "universityFallback": "Tribhuvan University"
     },
     "C032": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C032.jpg",
+      "sourceTitle": "Mahendra Multiple Campus (Nepalgunj) Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/mahendra-multiple-campus-nepalgunj/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mahendra Multiple Campus (Nepalgunj)",
+      "license": "Institutional Photo"
     },
     "C033": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C033.jpg",
+      "sourceTitle": "Mahendra Ratna Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/mahendra-ratna-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mahendra Ratna Campus",
+      "license": "Institutional Photo"
     },
     "C034": {
       "path": "/images/campuses/C034.jpg",
@@ -420,22 +480,20 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "C038": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C038.jpg",
+      "sourceTitle": "Nepalgunj Nursing Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/nepalgunj-nursing-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Nepalgunj Nursing Campus",
+      "license": "Institutional Photo"
     },
     "C039": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C039.jpg",
+      "sourceTitle": "Padma Kanya Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/padma-kanya-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Padma Kanya Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C040": {
       "path": "/images/campuses/C040.jpg",
@@ -462,13 +520,12 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     "C043": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C043.jpg",
+      "sourceTitle": "Pokhara Nursing Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/pokhara-nursing-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Pokhara Nursing Campus",
+      "license": "Institutional Photo"
     },
     "C044": {
       "path": "/images/campuses/C044.jpg",
@@ -544,13 +601,12 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     "C053": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C053.jpg",
+      "sourceTitle": "Saraswoti Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/saraswati-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Saraswoti Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C054": {
       "path": "/images/campuses/C054.jpg",
@@ -578,13 +634,12 @@
       "universityFallback": "Tribhuvan University"
     },
     "C057": {
-      "path": "/images/universities/U01.jpg",
-      "sourceTitle": "Tribhuvan University of Nepal-IMG 9531.JPG",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribhuvan_University_of_Nepal-IMG_9531.JPG",
-      "author": "Bijay Chaurasia",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Tribhuvan University"
+      "path": "/images/campuses/C057.jpg",
+      "sourceTitle": "Surkhet Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/surkhet-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Surkhet Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C058": {
       "path": "/images/universities/U01.jpg",
@@ -751,22 +806,20 @@
       "universityFallback": "Nepal Sanskrit University"
     },
     "C077": {
-      "path": "/images/universities/U03.jpg",
-      "sourceTitle": "Kathmandu University.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
-      "author": "Algosig",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Kathmandu University"
+      "path": "/images/campuses/C077.jpg",
+      "sourceTitle": "School of Arts Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/kathmandu-university-school-of-arts/",
+      "sourceLabel": "Edusanjal",
+      "author": "School of Arts",
+      "license": "Institutional Photo"
     },
     "C078": {
-      "path": "/images/universities/U03.jpg",
-      "sourceTitle": "Kathmandu University.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
-      "author": "Algosig",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Kathmandu University"
+      "path": "/images/campuses/C078.jpg",
+      "sourceTitle": "School of Education Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/kathmandu-university-school-of-education/",
+      "sourceLabel": "Edusanjal",
+      "author": "School of Education",
+      "license": "Institutional Photo"
     },
     "C079": {
       "path": "/images/campuses/C079.jpg",
@@ -803,13 +856,12 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "C083": {
-      "path": "/images/universities/U03.jpg",
-      "sourceTitle": "Kathmandu University.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathmandu_University.jpg",
-      "author": "Algosig",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Kathmandu University"
+      "path": "/images/campuses/C083.jpg",
+      "sourceTitle": "School of Science Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/kathmandu-university-school-of-science/",
+      "sourceLabel": "Edusanjal",
+      "author": "School of Science",
+      "license": "Institutional Photo"
     },
     "C084": {
       "path": "/images/campuses/C084.jpg",
@@ -896,88 +948,112 @@
       "universityFallback": "Agriculture and Forestry University"
     },
     "C094": {
-      "path": "/images/campuses/C094.svg",
-      "isBanner": true,
-      "sourceTitle": "Babai Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C095": {
-      "path": "/images/campuses/C095.svg",
-      "isBanner": true,
-      "sourceTitle": "Bageshwari Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C096": {
-      "path": "/images/campuses/C096.svg",
-      "isBanner": true,
-      "sourceTitle": "Bheri Gyanodaya Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C097": {
-      "path": "/images/campuses/C097.svg",
-      "isBanner": true,
-      "sourceTitle": "Bheri Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C098": {
-      "path": "/images/campuses/C098.svg",
-      "isBanner": true,
-      "sourceTitle": "Central/Graduate Schools, Surkhet Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C099": {
-      "path": "/images/campuses/C099.svg",
-      "isBanner": true,
-      "sourceTitle": "Jaljala Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C100": {
-      "path": "/images/campuses/C100.svg",
-      "isBanner": true,
-      "sourceTitle": "Musikot Khalanga Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C101": {
-      "path": "/images/campuses/C101.svg",
-      "isBanner": true,
-      "sourceTitle": "Narayan Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C102": {
-      "path": "/images/campuses/C102.svg",
-      "isBanner": true,
-      "sourceTitle": "Rara Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C103": {
-      "path": "/images/campuses/C103.svg",
-      "isBanner": true,
-      "sourceTitle": "School of Management (MUSOM) Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C104": {
-      "path": "/images/campuses/C104.svg",
-      "isBanner": true,
-      "sourceTitle": "Tila Karnali Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C105": {
-      "path": "/images/campuses/C105.svg",
-      "isBanner": true,
-      "sourceTitle": "Vidhyapur Janata Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U07.jpg",
+      "sourceTitle": "Mid-West University Campus, Birendranagar, Surkhet",
+      "sourceUrl": "https://edusanjal.com/university/mid-western-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Mid-West University",
+      "license": "Institutional Photo",
+      "universityFallback": "Mid-West University"
     },
     "C106": {
       "path": "/images/campuses/C106.jpg",
@@ -988,33 +1064,40 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "C107": {
-      "path": "/images/campuses/C107.svg",
-      "isBanner": true,
-      "sourceTitle": "Gaushala Engineering Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U09.jpg",
+      "sourceTitle": "Rajarshi Janak University Campus Gate, Janakpurdham",
+      "sourceUrl": "https://www.educatenepal.com/institutions/detail/rajarshi-janak-university",
+      "sourceLabel": "EducateNepal",
+      "author": "Rajarshi Janak University",
+      "license": "Institutional Photo",
+      "universityFallback": "Rajarshi Janak University"
     },
     "C108": {
-      "path": "/images/campuses/C108.svg",
-      "isBanner": true,
-      "sourceTitle": "Pandit Mangal Kumar Upadhyay Multiple Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U09.jpg",
+      "sourceTitle": "Rajarshi Janak University Campus Gate, Janakpurdham",
+      "sourceUrl": "https://www.educatenepal.com/institutions/detail/rajarshi-janak-university",
+      "sourceLabel": "EducateNepal",
+      "author": "Rajarshi Janak University",
+      "license": "Institutional Photo",
+      "universityFallback": "Rajarshi Janak University"
     },
     "C109": {
-      "path": "/images/campuses/C109.svg",
-      "isBanner": true,
-      "sourceTitle": "University Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U09.jpg",
+      "sourceTitle": "Rajarshi Janak University Campus Gate, Janakpurdham",
+      "sourceUrl": "https://www.educatenepal.com/institutions/detail/rajarshi-janak-university",
+      "sourceLabel": "EducateNepal",
+      "author": "Rajarshi Janak University",
+      "license": "Institutional Photo",
+      "universityFallback": "Rajarshi Janak University"
     },
     "C110": {
-      "path": "/images/universities/U10.png",
-      "sourceTitle": "Madan Bhandari University of Science and Technology.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madan_Bhandari_University_of_Science_and_Technology.png",
-      "author": "Kinsu08",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "path": "/images/universities/U10.jpg",
+      "sourceTitle": "Madan Bhandari University, Chitlang.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madan_Bhandari_University,_Chitlang.jpg",
+      "sourceLabel": "Wikimedia Commons",
+      "author": "Janak Bhatta",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "universityFallback": "Madan Bhandari University of Science and Technology"
     },
     "C111": {
@@ -1080,13 +1163,12 @@
       "universityFallback": "Far-Western University"
     },
     "C118": {
-      "path": "/images/universities/U11.jpg",
-      "sourceTitle": "Faculty of management Far-western University .jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
-      "author": "Harish.awasthi",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Far-Western University"
+      "path": "/images/campuses/C118.jpg",
+      "sourceTitle": "Jagannath Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/jagannath-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Jagannath Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C119": {
       "path": "/images/universities/U11.jpg",
@@ -1142,13 +1224,12 @@
       "universityFallback": "Far-Western University"
     },
     "C125": {
-      "path": "/images/universities/U11.jpg",
-      "sourceTitle": "Faculty of management Far-western University .jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faculty_of_management_Far-western_University_.jpg",
-      "author": "Harish.awasthi",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "universityFallback": "Far-Western University"
+      "path": "/images/campuses/C125.jpg",
+      "sourceTitle": "Tikapur Multiple Campus Campus Photo",
+      "sourceUrl": "https://edusanjal.com/college/tikapur-multiple-campus/",
+      "sourceLabel": "Edusanjal",
+      "author": "Tikapur Multiple Campus",
+      "license": "Institutional Photo"
     },
     "C126": {
       "path": "/images/universities/U11.jpg",
@@ -1160,48 +1241,60 @@
       "universityFallback": "Far-Western University"
     },
     "C127": {
-      "path": "/images/campuses/C127.svg",
-      "isBanner": true,
-      "sourceTitle": "Central / Main Campus (planned) Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U12.jpg",
+      "sourceTitle": "Arun River Valley, Sankhuwasabha (Planned Campus Region)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:This_is_Arun_river_valley._View_towards_Hatiya._-_panoramio.jpg",
+      "sourceLabel": "Wikimedia Commons",
+      "author": "Wikimedia Commons Contributor",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "universityFallback": "Vidushi Yogmaya Himalayan Ayurveda University"
     },
     "C128": {
-      "path": "/images/campuses/C128.svg",
-      "isBanner": true,
-      "sourceTitle": "Multi-campus model (campus not specified) Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U13.png",
+      "isEmblem": false,
+      "sourceTitle": "University of Nepal Official Banner",
+      "sourceUrl": "https://edusanjal.com/university/university-of-nepal/",
+      "sourceLabel": "Edusanjal",
+      "author": "University of Nepal",
+      "license": "Official Banner",
+      "universityFallback": "University of Nepal"
     },
     "C129": {
-      "path": "/images/campuses/C129.svg",
-      "isBanner": true,
-      "sourceTitle": "Main Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U14.jpg",
+      "sourceTitle": "Martyr Dashrath Chand University of Health Sciences Central Administration, Geta",
+      "sourceUrl": "https://edusanjal.com/university/sahid-dasharath-chand-health-science-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Martyr Dashrath Chand University of Health Sciences",
+      "license": "Institutional Photo",
+      "universityFallback": "Martyr Dashrath Chand University of Health Sciences"
     },
     "C130": {
-      "path": "/images/universities/U15.png",
-      "sourceTitle": "New Logo of Purbanchal University.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Logo_of_Purbanchal_University.png",
-      "author": "Purbanchaluniversity",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "path": "/images/universities/U15.jpg",
+      "sourceTitle": "Purbanchal University Central Campus, Gothgaun, Morang",
+      "sourceUrl": "https://edusanjal.com/university/purbanchal-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Purbanchal University",
+      "license": "Institutional Photo",
       "universityFallback": "Purbanchal University"
     },
     "C131": {
-      "path": "/images/campuses/C131.svg",
-      "isBanner": true,
-      "sourceTitle": "Manmohan Technical University Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U16.jpg",
+      "sourceTitle": "Manmohan Technical University Campus, Budhiganga, Morang",
+      "sourceUrl": "https://mtu.edu.np",
+      "sourceLabel": "MTU Official Website",
+      "author": "Manmohan Technical University",
+      "license": "Institutional Photo",
+      "universityFallback": "Manmohan Technical University"
     },
     "C132": {
-      "path": "/images/campuses/C132.svg",
-      "isBanner": true,
-      "sourceTitle": "Gandaki University Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U17.jpg",
+      "sourceTitle": "Gandaki University Campus, Pokhara",
+      "sourceUrl": "https://edusanjal.com/university/gandaki-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Gandaki University",
+      "license": "Institutional Photo",
+      "universityFallback": "Gandaki University"
     },
     "C133": {
       "path": "/images/campuses/C133.jpg",
@@ -1212,11 +1305,13 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "C134": {
-      "path": "/images/campuses/C134.svg",
-      "isBanner": true,
-      "sourceTitle": "Madhesh University Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U19.jpg",
+      "sourceTitle": "Madhesh University Building, Birgunj, Parsa",
+      "sourceUrl": "https://www.collegenp.com/university/madhesh-university/",
+      "sourceLabel": "CollegeNP",
+      "author": "Madhesh University",
+      "license": "Institutional Photo",
+      "universityFallback": "Madhesh University"
     },
     "C135": {
       "path": "/images/campuses/C135.jpg",
@@ -1227,11 +1322,14 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     "C136": {
-      "path": "/images/campuses/C136.svg",
-      "isBanner": true,
-      "sourceTitle": "Bagmati University Campus Institutional Banner",
-      "author": "uniFind Nepal",
-      "license": "Institutional Banner"
+      "path": "/images/universities/U21.png",
+      "isEmblem": true,
+      "sourceTitle": "Bagmati University Official Emblem",
+      "sourceUrl": "https://edusanjal.com/university/bagmati-university/",
+      "sourceLabel": "Edusanjal",
+      "author": "Bagmati University",
+      "license": "Official Emblem",
+      "universityFallback": "Bagmati University"
     }
   }
 }

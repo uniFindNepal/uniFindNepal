@@ -1,14 +1,3 @@
-/**
- * frontend/src/styles.css
- *
- * uniFind Nepal — Student-focused higher-education discovery platform for Nepal.
- * Designed following the unslop methodology:
- * - Warm/Graphite light palette (#fafafa page, #ffffff cards, #f4f4f5 raised surfaces)
- * - Three text roles: Primary (#171717), Secondary (#525252), Muted (#737373)
- * - Single high-contrast accent: Institutional Cobalt (#1d4ed8)
- * - 4px spacing grid, nested radii, tabular numerals, one easing curve
- */
-
 :root {
   --bg-page: #fafafa;
   --bg-alt: #f4f4f5;

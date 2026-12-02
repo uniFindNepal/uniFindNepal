@@ -1,19 +1,8 @@
-/**
- * backend/routes/provinces.js
- *
- * Strictly READ-ONLY (GET/SELECT) endpoints for exploring higher education
- * by province across Nepal's 7 provinces. Uses clean human-readable URL slugs.
- */
-
 const express = require('express');
 const router = express.Router();
 const { pool } = require('../db');
-const { OFFICIAL_WEBSITES, toSlug, buildUniqueSlugs } = require('../data/academicEnrichment');
+const { OFFICIAL_WEBSITES, getUniversityRanking, toSlug, getCampusSlugMap } = require('../data/academicEnrichment');
 
-/**
- * GET /api/provinces
- * Returns all 7 provinces with live counts of universities and campuses.
- */
 router.get('/', async (req, res) => {
   try {
     const [rows] = await pool.query(`
@@ -43,10 +32,6 @@ router.get('/', async (req, res) => {
   }
 });
 
-/**
- * GET /api/provinces/:slug
- * Returns full details for a single province by its readable name slug (e.g. 'bagmati').
- */
 router.get('/:slug', async (req, res) => {
   const targetSlug = req.params.slug.trim().toLowerCase();
   try {
@@ -59,10 +44,7 @@ router.get('/:slug', async (req, res) => {
       return res.status(404).json({ error: 'Province not found.' });
     }
 
-    const [allCampusesForSlugs] = await pool.query(
-      'SELECT Campus_ID, Campus_Name FROM CAMPUS ORDER BY Campus_ID ASC'
-    );
-    const campusSlugs = buildUniqueSlugs(allCampusesForSlugs, 'Campus_Name', 'Campus_ID');
+    const campusSlugs = await getCampusSlugMap(pool);
 
     const [universities] = await pool.query(
       `SELECT
@@ -106,7 +88,8 @@ router.get('/:slug', async (req, res) => {
         headquarters: u.Headquarters_Location,
         classification: u.Classification,
         campusCount: Number(u.campusCount) || 0,
-        officialWebsite: OFFICIAL_WEBSITES[u.University_ID]?.url || null
+        officialWebsite: OFFICIAL_WEBSITES[u.University_ID]?.url || null,
+        ranking: getUniversityRanking(u.University_ID)
       })),
       campuses: campuses.map((c) => ({
         slug: campusSlugs[c.Campus_ID] || toSlug(c.Campus_Name),

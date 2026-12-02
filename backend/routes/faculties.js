@@ -1,9 +1,3 @@
-/**
- * backend/routes/faculties.js
- *
- * Strictly READ-ONLY (GET/SELECT) endpoints for browsing academic faculties.
- */
-
 const express = require('express');
 const router = express.Router();
 const { pool } = require('../db');

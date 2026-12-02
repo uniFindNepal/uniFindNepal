@@ -1,15 +1,3 @@
-/**
- * backend/data/academicEnrichment.js
- *
- * Read-only reference metadata that complements the 10-table university_major_db
- * without modifying any MySQL tables:
- *   1. URL slug generator (keeps internal database IDs hidden from public URLs)
- *   2. Verified official university websites
- *   3. Multi-category academic classification into the 9 student-friendly categories
- *   4. Verified fee range references (in NPR) with explicit source and verification date,
- *      clearly distinguishing verified figures from unverified/institution-dependent fees.
- */
-
 const ACADEMIC_CATEGORIES = [
   {
     id: 'it-computer-science',
@@ -58,9 +46,6 @@ const ACADEMIC_CATEGORIES = [
   }
 ];
 
-/**
- * Verified official websites for Nepal's universities.
- */
 const OFFICIAL_WEBSITES = {
   U01: { url: 'https://tu.edu.np', verifiedDate: '2026-11' },
   U02: { url: 'https://nsu.edu.np', verifiedDate: '2026-11' },
@@ -82,11 +67,36 @@ const OFFICIAL_WEBSITES = {
   U21: { url: 'https://bpu.edu.np', verifiedDate: '2026-11' }
 };
 
-/**
- * Verified fee reference information where publicly standardized by national
- * commissions or constituent campus schedules. All other courses explicitly return
- * status: 'unverified' so no fee figure is ever invented.
- */
+// Verified published national rankings (EduRank + THE World University Rankings where listed).
+const UNIVERSITY_RANKINGS = {
+  U01: { nepalRank: 1, globalBand: 'THE World 1801–2000', source: 'EduRank & Times Higher Education' },
+  U03: { nepalRank: 2, globalBand: 'THE World 1801–2000', source: 'EduRank & Times Higher Education' },
+  U04: { nepalRank: 3, globalBand: null, source: 'EduRank' },
+  U06: { nepalRank: 4, globalBand: null, source: 'EduRank' },
+  U15: { nepalRank: 5, globalBand: null, source: 'EduRank' },
+  U11: { nepalRank: 6, globalBand: null, source: 'EduRank' },
+  U05: { nepalRank: 7, globalBand: null, source: 'EduRank' },
+  U07: { nepalRank: 8, globalBand: null, source: 'EduRank' },
+  U02: { nepalRank: 9, globalBand: null, source: 'EduRank' }
+};
+
+function getUniversityRanking(universityId) {
+  const entry = UNIVERSITY_RANKINGS[universityId];
+  if (!entry) {
+    return {
+      status: 'unranked',
+      nepalRank: null,
+      globalBand: null,
+      source: 'Not yet indexed in national rankings'
+    };
+  }
+  return {
+    status: 'ranked',
+    ...entry
+  };
+}
+
+// Returns verified national fee ceilings where published; otherwise marks as unavailable.
 function getCourseFeeInfo(courseName, facultyName) {
   const c = String(courseName || '').toLowerCase();
   const f = String(facultyName || '').toLowerCase();
@@ -152,16 +162,11 @@ function getCourseFeeInfo(courseName, facultyName) {
   };
 }
 
-/**
- * Classifies a course (given its Course_Name and parent Faculty_Name) into one or more
- * of the 9 student-friendly academic categories without arbitrary single-bucket forcing.
- */
 function classifyCourseCategories(courseName, facultyName) {
   const c = String(courseName || '').toLowerCase();
   const f = String(facultyName || '').toLowerCase();
   const matched = new Set();
 
-  // 1. IT / Computer Science
   if (
     /\b(computer science|computer engineering|computer applications|b\.tech in it|b\.tech in cs|bachelor of it|it and other)\b/i.test(c) ||
     (c === 'technology' && (f.includes('information technology') || f.includes('science & technology')))
@@ -169,7 +174,6 @@ function classifyCourseCategories(courseName, facultyName) {
     matched.add('IT / Computer Science');
   }
 
-  // 2. Engineering
   if (
     /\b(engineering|b\.tech in civil|technical programmes)\b/i.test(c) ||
     (c.includes('programmes within') && f.includes('engineering'))
@@ -177,33 +181,28 @@ function classifyCourseCategories(courseName, facultyName) {
     matched.add('Engineering');
   }
 
-  // 3. Medical / Health
   if (
     /\b(mbbs|clinical medicine|medical|medicine|nursing|midwifery|bams|ayurvedic|dentistry|pharmacy|public health|physiotherapy|laboratory technology|health sciences|allied health)\b/i.test(c)
   ) {
     matched.add('Medical / Health');
   }
 
-  // 4. Management
   if (
     /\b(bbs|bba|bbm|mba|management|accounting|finance|commerce|public administration|sports management)\b/i.test(c)
   ) {
     matched.add('Management');
   }
 
-  // 5. Education
   if (/\b(b\.ed|education|teacher|curriculum|educational leadership)\b/i.test(c)) {
     matched.add('Education');
   }
 
-  // 6. Agriculture
   if (
     /\b(agriculture|agronomy|horticulture|plant protection|soil science|animal science|forestry|natural resource|wildlife|environmental conservation|veterinary|fisheries|biotechnology)\b/i.test(c)
   ) {
     matched.add('Agriculture');
   }
 
-  // 7. Science
   if (
     /\b(mathematics|physics|chemistry|biology|microbiology|statistics|b\.sc|science|interdisciplinary research)\b/i.test(c) &&
     !c.includes('social science') &&
@@ -216,19 +215,17 @@ function classifyCourseCategories(courseName, facultyName) {
     matched.add('Science');
   }
 
-  // 8. Law
   if (/\b(llb|law|legal studies)\b/i.test(c)) {
     matched.add('Law');
   }
 
-  // 9. Humanities / Social Sciences
   if (
     /\b(ba\b|languages|translation|fine arts|painting|sculpture|social sciences|sanskrit|vedic|philosophy|grammar|literature|traditional knowledge|humanities|development studies|social work|psychology|economics|buddhist|pali|liberal arts)\b/i.test(c)
   ) {
     matched.add('Humanities / Social Sciences');
   }
 
-  // Fallback check against faculty name if a broad/umbrella course row wasn't matched directly
+  // Fall back to faculty name for broad umbrella course entries
   if (matched.size === 0) {
     if (f.includes('engineering')) matched.add('Engineering');
     if (f.includes('management')) matched.add('Management');
@@ -245,9 +242,6 @@ function classifyCourseCategories(courseName, facultyName) {
   return Array.from(matched);
 }
 
-/**
- * Generates a URL-friendly slug from any human-readable name.
- */
 function toSlug(text) {
   return String(text || '')
     .toLowerCase()
@@ -255,11 +249,7 @@ function toSlug(text) {
     .replace(/^-+|-+$/g, '');
 }
 
-/**
- * Generates clean human-readable URL slugs for an array of rows.
- * Only appends a numeric suffix (-2, -3) if two items share the exact same name,
- * so internal database IDs (like C046 or CRS020) are NEVER exposed in URLs.
- */
+// Appends -2, -3 only on duplicate names so internal DB IDs stay out of public URLs.
 function buildUniqueSlugs(rows, nameField, idField) {
   const counts = {};
   const slugById = {};
@@ -271,10 +261,16 @@ function buildUniqueSlugs(rows, nameField, idField) {
   return slugById;
 }
 
-/**
- * Expands common student search synonyms (+2 terms, abbreviations, cities)
- * into matching keywords for intuitive search.
- */
+async function getCampusSlugMap(pool) {
+  const [rows] = await pool.query('SELECT Campus_ID, Campus_Name FROM CAMPUS ORDER BY Campus_ID ASC');
+  return buildUniqueSlugs(rows, 'Campus_Name', 'Campus_ID');
+}
+
+async function getCourseSlugMap(pool) {
+  const [rows] = await pool.query('SELECT Course_ID, Course_Name FROM FACULTY_COURSE ORDER BY Course_ID ASC');
+  return buildUniqueSlugs(rows, 'Course_Name', 'Course_ID');
+}
+
 function expandStudentSearchTerms(rawQuery) {
   const q = String(rawQuery || '').trim().toLowerCase();
   if (!q) return [];
@@ -317,9 +313,13 @@ function expandStudentSearchTerms(rawQuery) {
 module.exports = {
   ACADEMIC_CATEGORIES,
   OFFICIAL_WEBSITES,
+  UNIVERSITY_RANKINGS,
+  getUniversityRanking,
   getCourseFeeInfo,
   classifyCourseCategories,
   toSlug,
   buildUniqueSlugs,
+  getCampusSlugMap,
+  getCourseSlugMap,
   expandStudentSearchTerms
 };

@@ -1,12 +1,3 @@
-/**
- * backend/routes/courses.js
- *
- * Strictly READ-ONLY (GET/SELECT) endpoints for exploring courses and academic programs
- * across Nepal. Supports filtering by the 9 student-friendly Academic Categories,
- * Faculty, Degree Level, University, Campus, Duration, Fee Verification status, and search query.
- * Uses clean human-readable URL slugs (e.g. /courses/computer-engineering, /courses/computer-science).
- */
-
 const express = require('express');
 const router = express.Router();
 const { pool } = require('../db');
@@ -16,21 +7,11 @@ const {
   getCourseFeeInfo,
   toSlug,
   buildUniqueSlugs,
+  getCampusSlugMap,
+  getCourseSlugMap,
   expandStudentSearchTerms
 } = require('../data/academicEnrichment');
 
-/**
- * GET /api/courses
- * Optional query params:
- *   - search: filter by course name, synonym, or faculty name
- *   - category: filter by one of the 9 academic category names or slugs
- *   - faculty: filter by faculty name or slug
- *   - degreeLevel: filter by degree level (e.g. 'Bachelor', 'Master', 'PhD')
- *   - university: filter by university slug or name
- *   - campus: filter by campus slug or name
- *   - duration: filter by duration keyword (e.g. '4 Years', '2 Years', '5.5 Years')
- *   - feeStatus: 'verified' (only courses with verified national fee schedules)
- */
 router.get('/', async (req, res) => {
   try {
     const search = (req.query.search || '').trim();
@@ -42,15 +23,8 @@ router.get('/', async (req, res) => {
     const duration = (req.query.duration || '').trim().toLowerCase();
     const feeStatus = (req.query.feeStatus || '').trim().toLowerCase();
 
-    const [allForSlugs] = await pool.query(
-      'SELECT Course_ID, Course_Name FROM FACULTY_COURSE ORDER BY Course_ID ASC'
-    );
-    const courseSlugs = buildUniqueSlugs(allForSlugs, 'Course_Name', 'Course_ID');
-
-    const [allCampusesForSlugs] = await pool.query(
-      'SELECT Campus_ID, Campus_Name FROM CAMPUS ORDER BY Campus_ID ASC'
-    );
-    const campusSlugs = buildUniqueSlugs(allCampusesForSlugs, 'Campus_Name', 'Campus_ID');
+    const courseSlugs = await getCourseSlugMap(pool);
+    const campusSlugs = await getCampusSlugMap(pool);
 
     const [rows] = await pool.query(`
       SELECT
@@ -176,10 +150,6 @@ router.get('/', async (req, res) => {
   }
 });
 
-/**
- * GET /api/courses/:slug
- * Returns full details for a course by its clean readable URL slug (e.g. 'computer-engineering').
- */
 router.get('/:slug', async (req, res) => {
   const targetSlug = req.params.slug.trim().toLowerCase();
   try {
@@ -208,10 +178,7 @@ router.get('/:slug', async (req, res) => {
       return res.status(404).json({ error: 'Course not found.' });
     }
 
-    const [allCampusesForSlugs] = await pool.query(
-      'SELECT Campus_ID, Campus_Name FROM CAMPUS ORDER BY Campus_ID ASC'
-    );
-    const campusSlugs = buildUniqueSlugs(allCampusesForSlugs, 'Campus_Name', 'Campus_ID');
+    const campusSlugs = await getCampusSlugMap(pool);
 
     const [degreeLevels] = await pool.query(
       `SELECT Degree_Level, Duration

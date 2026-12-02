@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { EntityPhoto, PhotoCredit, BookmarkButton } from '../components/MediaWidgets';
@@ -83,6 +83,14 @@ export default function UniversityDetailPage() {
               <div>
                 <div className="detail-kv-label">Constituent Campuses</div>
                 <div className="detail-kv-val">{uni.campuses ? uni.campuses.length : 0} Campuses</div>
+              </div>
+              <div>
+                <div className="detail-kv-label">Education Quality Ranking</div>
+                <div className="detail-kv-val">
+                  {uni.ranking?.nepalRank
+                    ? `#${uni.ranking.nepalRank} in Nepal${uni.ranking.globalBand ? ` · ${uni.ranking.globalBand}` : ''} (${uni.ranking.source})`
+                    : 'Not yet indexed in national rankings'}
+                </div>
               </div>
               <div>
                 <div className="detail-kv-label">Official Website</div>

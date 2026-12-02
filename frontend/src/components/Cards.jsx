@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { EntityPhoto, PhotoCredit, BookmarkButton } from './MediaWidgets';
 
@@ -39,6 +38,15 @@ export function UniversityCard({ university }) {
           <span>
             <strong>Constituent Campuses:</strong> {Number(university.campusCount) || 0} campuses
           </span>
+          {university.ranking?.nepalRank ? (
+            <span>
+              <strong>Nepal Rank:</strong> #{university.ranking.nepalRank} ({university.ranking.source})
+            </span>
+          ) : (
+            <span>
+              <strong>Nepal Rank:</strong> Not yet ranked
+            </span>
+          )}
           {emailDisplay && (
             <span>
               <strong>Contact:</strong> {emailDisplay}

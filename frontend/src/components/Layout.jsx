@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { api } from "../api";
 import { useApp } from "../hooks/useApp";
@@ -213,7 +213,6 @@ export function Header() {
         </div>
       </header>
 
-      {/* Global Quick Search Modal */}
       {searchOpen && (
         <div
           className="search-modal-backdrop"

@@ -1,11 +1,3 @@
-/**
- * backend/server.js
- *
- * Strictly READ-ONLY Express server for uniFindNepal.
- * Blocks all non-GET HTTP methods on /api/* and serves the public
- * student discovery platform.
- */
-
 const express = require('express');
 const cors = require('cors');
 const fs = require('fs');
@@ -26,7 +18,7 @@ const PORT = Number(process.env.PORT) || 3000;
 
 app.use(cors());
 
-// Strict Read-Only HTTP Method Guard on all API routes
+// Enforce read-only access on all API routes
 app.use('/api', (req, res, next) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     return res.status(405).json({
@@ -36,14 +28,12 @@ app.use('/api', (req, res, next) => {
   next();
 });
 
-// Serve built React frontend static assets (frontend/dist) if present
 const frontendDist = path.join(__dirname, '../frontend/dist');
 const frontendIndex = path.join(frontendDist, 'index.html');
 if (fs.existsSync(frontendDist)) {
   app.use(express.static(frontendDist));
 }
 
-// Health check
 app.get('/api/health', async (req, res) => {
   try {
     const dbInfo = await testConnection();
@@ -61,7 +51,6 @@ app.get('/api/health', async (req, res) => {
   }
 });
 
-// Mount Read-Only API Routes
 app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/universities', universitiesRoutes);
 app.use('/api/campuses', campusesRoutes);
@@ -70,12 +59,11 @@ app.use('/api/faculties', facultiesRoutes);
 app.use('/api/courses', coursesRoutes);
 app.use('/api/degree-levels', degreeLevelsRoutes);
 
-// 404 for unknown API paths
 app.use('/api', (req, res) => {
   res.status(404).json({ error: `API endpoint not found: ${req.method} ${req.originalUrl}` });
 });
 
-// Serve React index.html for client-side routes if built, otherwise show API info
+// Fallback to built React SPA for client-side routes
 app.use((req, res) => {
   if (fs.existsSync(frontendIndex)) {
     return res.sendFile(frontendIndex);

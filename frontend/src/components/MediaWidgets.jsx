@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useApp } from '../hooks/useApp';
 
 export function EntityPhoto({ type, imageKey, altName }) {
@@ -46,6 +46,7 @@ export function PhotoCredit({ type, imageKey }) {
   }
 
   const prefix = meta.universityFallback ? `${meta.universityFallback} photo` : 'Photo';
+  const sourceLabel = meta.sourceLabel || 'Wikimedia Commons';
 
   return (
     <div className="card-credit-line">
@@ -56,7 +57,7 @@ export function PhotoCredit({ type, imageKey }) {
         rel="noopener noreferrer"
         onClick={(e) => e.stopPropagation()}
       >
-        Wikimedia Commons ({meta.license})
+        {sourceLabel} ({meta.license})
       </a>
     </div>
   );

@@ -1,29 +1,16 @@
-/**
- * backend/routes/universities.js
- *
- * Strictly READ-ONLY (GET/SELECT) endpoints for exploring universities in Nepal.
- * Uses clean human-readable URL slugs (e.g. /universities/tribhuvan-university).
- */
-
 const express = require('express');
 const router = express.Router();
 const { pool } = require('../db');
 const {
   OFFICIAL_WEBSITES,
+  getUniversityRanking,
   classifyCourseCategories,
   toSlug,
-  buildUniqueSlugs,
+  getCampusSlugMap,
+  getCourseSlugMap,
   expandStudentSearchTerms
 } = require('../data/academicEnrichment');
 
-/**
- * GET /api/universities
- * Optional query params:
- *   - search: filter by university name, abbreviation (TU, KU, PU), or headquarters
- *   - province: filter by Province_Name or slug
- *   - classification: 'Federal' | 'Provincial'
- *   - sort: 'name' | 'campuses-desc'
- */
 router.get('/', async (req, res) => {
   try {
     const search = (req.query.search || '').trim();
@@ -63,7 +50,8 @@ router.get('/', async (req, res) => {
       classification: u.Classification,
       campusCount: Number(u.campusCount) || 0,
       emails: u.contactEmails ? u.contactEmails.split(', ').filter(Boolean) : [],
-      officialWebsite: OFFICIAL_WEBSITES[u.University_ID]?.url || null
+      officialWebsite: OFFICIAL_WEBSITES[u.University_ID]?.url || null,
+      ranking: getUniversityRanking(u.University_ID)
     }));
 
     if (search) {
@@ -87,6 +75,12 @@ router.get('/', async (req, res) => {
 
     if (sort === 'campuses-desc') {
       universities.sort((a, b) => b.campusCount - a.campusCount || a.name.localeCompare(b.name));
+    } else if (sort === 'rank-asc') {
+      universities.sort((a, b) => {
+        const ra = a.ranking?.nepalRank ?? Number.POSITIVE_INFINITY;
+        const rb = b.ranking?.nepalRank ?? Number.POSITIVE_INFINITY;
+        return ra - rb || a.name.localeCompare(b.name);
+      });
     }
 
     res.json(universities);
@@ -96,10 +90,6 @@ router.get('/', async (req, res) => {
   }
 });
 
-/**
- * GET /api/universities/:slug
- * Looks up a single university by its readable URL slug (e.g. 'tribhuvan-university').
- */
 router.get('/:slug', async (req, res) => {
   const targetSlug = req.params.slug.trim().toLowerCase();
   try {
@@ -128,15 +118,8 @@ router.get('/:slug', async (req, res) => {
       return res.status(404).json({ error: 'University not found.' });
     }
 
-    const [allCampusesForSlugs] = await pool.query(
-      'SELECT Campus_ID, Campus_Name FROM CAMPUS ORDER BY Campus_ID ASC'
-    );
-    const campusSlugs = buildUniqueSlugs(allCampusesForSlugs, 'Campus_Name', 'Campus_ID');
-
-    const [allCoursesForSlugs] = await pool.query(
-      'SELECT Course_ID, Course_Name FROM FACULTY_COURSE ORDER BY Course_ID ASC'
-    );
-    const courseSlugs = buildUniqueSlugs(allCoursesForSlugs, 'Course_Name', 'Course_ID');
+    const campusSlugs = await getCampusSlugMap(pool);
+    const courseSlugs = await getCourseSlugMap(pool);
 
     const [emails] = await pool.query(
       `SELECT Contact_Email
@@ -184,6 +167,7 @@ router.get('/:slug', async (req, res) => {
       classification: uni.Classification,
       officialWebsite: OFFICIAL_WEBSITES[uni.University_ID]?.url || null,
       websiteVerifiedDate: OFFICIAL_WEBSITES[uni.University_ID]?.verifiedDate || null,
+      ranking: getUniversityRanking(uni.University_ID),
       emails: emails.map((e) => e.Contact_Email),
       campuses: campuses.map((c) => ({
         slug: campusSlugs[c.Campus_ID] || toSlug(c.Campus_Name),

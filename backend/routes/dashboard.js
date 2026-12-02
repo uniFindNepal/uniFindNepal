@@ -1,28 +1,17 @@
-/**
- * backend/routes/dashboard.js
- *
- * Strictly READ-ONLY (GET/SELECT) homepage discovery & unified search endpoints
- * for uniFindNepal. Uses clean human-readable URL slugs and supports student
- * search synonyms (e.g., 'TU', 'KU', 'IOE', 'IT', 'CSIT', 'BBA', 'doctor').
- */
-
 const express = require('express');
 const router = express.Router();
 const { pool } = require('../db');
 const {
   ACADEMIC_CATEGORIES,
   OFFICIAL_WEBSITES,
+  getUniversityRanking,
   classifyCourseCategories,
   toSlug,
   buildUniqueSlugs,
+  getCampusSlugMap,
   expandStudentSearchTerms
 } = require('../data/academicEnrichment');
 
-/**
- * GET /api/dashboard
- * Returns live database statistics, featured universities, featured campuses,
- * provincial distribution, and the 9 academic categories with course counts.
- */
 router.get('/', async (req, res) => {
   try {
     const [[counts]] = await pool.query(`
@@ -84,13 +73,11 @@ router.get('/', async (req, res) => {
       province: u.Province_Name,
       classification: u.Classification,
       campusCount: Number(u.campusCount) || 0,
-      officialWebsite: OFFICIAL_WEBSITES[u.University_ID]?.url || null
+      officialWebsite: OFFICIAL_WEBSITES[u.University_ID]?.url || null,
+      ranking: getUniversityRanking(u.University_ID)
     }));
 
-    const [allCampusesForSlugs] = await pool.query(
-      'SELECT Campus_ID, Campus_Name FROM CAMPUS ORDER BY Campus_ID ASC'
-    );
-    const campusSlugs = buildUniqueSlugs(allCampusesForSlugs, 'Campus_Name', 'Campus_ID');
+    const campusSlugs = await getCampusSlugMap(pool);
 
     const [campRows] = await pool.query(`
       SELECT
@@ -155,11 +142,6 @@ router.get('/', async (req, res) => {
   }
 });
 
-/**
- * GET /api/dashboard/search?q=...
- * Unified search across Universities, Campuses, Courses, and Provinces.
- * Expands student abbreviations ('TU', 'KU', 'IOE', 'IT', 'CSIT', 'BBA', 'doctor').
- */
 router.get('/search', async (req, res) => {
   const q = (req.query.q || '').trim();
   if (!q) {
@@ -232,17 +214,20 @@ router.get('/search', async (req, res) => {
       }));
 
     const courses = allCourses
-      .filter((c) => {
-        const cats = classifyCourseCategories(c.Course_Name, c.Faculty_Name);
-        return matchesAnyTerm(c.Course_Name, c.Faculty_Name, cats.join(' '));
-      })
-      .slice(0, 8)
       .map((c) => ({
-        slug: courseSlugs[c.Course_ID] || toSlug(c.Course_Name),
-        name: c.Course_Name,
-        facultyName: c.Faculty_Name,
-        duration: c.Duration,
+        row: c,
         categories: classifyCourseCategories(c.Course_Name, c.Faculty_Name)
+      }))
+      .filter(({ row, categories }) =>
+        matchesAnyTerm(row.Course_Name, row.Faculty_Name, categories.join(' '))
+      )
+      .slice(0, 8)
+      .map(({ row, categories }) => ({
+        slug: courseSlugs[row.Course_ID] || toSlug(row.Course_Name),
+        name: row.Course_Name,
+        facultyName: row.Faculty_Name,
+        duration: row.Duration,
+        categories
       }));
 
     const provinces = allProvs

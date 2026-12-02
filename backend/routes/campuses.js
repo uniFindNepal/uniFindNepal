@@ -1,11 +1,3 @@
-/**
- * backend/routes/campuses.js
- *
- * Strictly READ-ONLY (GET/SELECT) endpoints for exploring constituent campuses
- * across Nepal. Uses clean human-readable URL slugs (e.g. /campuses/pulchowk-campus)
- * and never exposes Campus_ID in UI payloads or URLs.
- */
-
 const express = require('express');
 const router = express.Router();
 const { pool } = require('../db');
@@ -14,26 +6,18 @@ const {
   classifyCourseCategories,
   toSlug,
   buildUniqueSlugs,
+  getCampusSlugMap,
+  getCourseSlugMap,
   expandStudentSearchTerms
 } = require('../data/academicEnrichment');
 
-/**
- * GET /api/campuses
- * Optional query params:
- *   - search: filter by campus name, city, or offered discipline
- *   - university: filter by university slug or name
- *   - province: filter by province name or slug
- */
 router.get('/', async (req, res) => {
   try {
     const search = (req.query.search || '').trim();
     const university = (req.query.university || '').trim().toLowerCase();
     const province = (req.query.province || '').trim().toLowerCase();
 
-    const [allForSlugs] = await pool.query(
-      'SELECT Campus_ID, Campus_Name FROM CAMPUS ORDER BY Campus_ID ASC'
-    );
-    const campusSlugs = buildUniqueSlugs(allForSlugs, 'Campus_Name', 'Campus_ID');
+    const campusSlugs = await getCampusSlugMap(pool);
 
     const [rows] = await pool.query(`
       SELECT
@@ -95,10 +79,6 @@ router.get('/', async (req, res) => {
   }
 });
 
-/**
- * GET /api/campuses/:slug
- * Returns full details for a single campus by its readable URL slug (e.g. 'pulchowk-campus').
- */
 router.get('/:slug', async (req, res) => {
   const targetSlug = req.params.slug.trim().toLowerCase();
   try {
@@ -137,10 +117,7 @@ router.get('/:slug', async (req, res) => {
       return res.status(404).json({ error: 'Campus not found.' });
     }
 
-    const [allCoursesForSlugs] = await pool.query(
-      'SELECT Course_ID, Course_Name FROM FACULTY_COURSE ORDER BY Course_ID ASC'
-    );
-    const courseSlugs = buildUniqueSlugs(allCoursesForSlugs, 'Course_Name', 'Course_ID');
+    const courseSlugs = await getCourseSlugMap(pool);
 
     const [faculties] = await pool.query(
       `SELECT

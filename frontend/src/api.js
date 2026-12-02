@@ -1,18 +1,7 @@
-/**
- * Centralized Read-Only API helper for uniFind Nepal.
- *
- * All React components call these functions instead of writing
- * raw fetch() URLs everywhere.
- *
- * API requests are sent to the Express backend.
- * The backend runs SELECT-only queries against MySQL.
- */
-
 const API_BASE_URL = (import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
 
 async function fetchJson(url) {
-  // Send API requests to the deployed backend.
-  // Keep image-credit requests on the frontend.
+  // Only prefix /api/* with API_BASE_URL; static assets like /images/credits.json stay local.
   const requestUrl = url.startsWith("/api/") ? `${API_BASE_URL}${url}` : url;
 
   const res = await fetch(requestUrl);

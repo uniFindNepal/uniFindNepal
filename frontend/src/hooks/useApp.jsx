@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
+import { createContext, useContext, useState, useEffect, useCallback } from 'react';
 import { api } from '../api';
 
 const SAVED_STORAGE_KEY = 'unifindnepal_saved_v1';
@@ -31,7 +31,6 @@ export function AppProvider({ children }) {
     try {
       localStorage.setItem(SAVED_STORAGE_KEY, JSON.stringify(savedItems));
     } catch {
-      // ignore storage errors
     }
   }, [savedItems]);
 
@@ -76,7 +75,7 @@ export function AppProvider({ children }) {
       if (credit) {
         return {
           src: credit.path,
-          isEmblem: credit.path.endsWith('.png'),
+          isEmblem: typeof credit.isEmblem === 'boolean' ? credit.isEmblem : credit.path.endsWith('.png'),
           hasCredit: true,
           ...credit
         };
